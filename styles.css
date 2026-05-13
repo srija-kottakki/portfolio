@@ -421,10 +421,13 @@ h1 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
+  align-items: stretch;
 }
 
 .project-card {
   position: relative;
+  display: grid;
+  grid-template-rows: 340px 1fr;
   overflow: hidden;
   border: 1px solid rgba(255, 255, 255, 0.72);
   border-radius: var(--radius-xl);
@@ -465,28 +468,26 @@ h1 {
 }
 
 .project-wide {
-  display: grid;
-  grid-column: 1 / -1;
-  grid-template-columns: minmax(0, 1.08fr) minmax(280px, 0.68fr);
-  align-items: stretch;
+  grid-column: auto;
 }
 
 .project-wide .thumb {
-  min-height: 360px;
+  min-height: 0;
 }
 
 .project-wide .project-meta {
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  padding: 34px;
+  justify-content: flex-start;
+  padding: 24px;
 }
 
 .thumb {
   position: relative;
-  min-height: 330px;
+  min-height: 0;
+  height: 100%;
   overflow: hidden;
-  border-radius: var(--radius-xl);
+  border-radius: 26px;
   margin: 10px;
   background: linear-gradient(145deg, rgba(243, 239, 232, 0.92), rgba(255, 255, 255, 0.76));
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8);
@@ -514,7 +515,10 @@ h1 {
 .project-meta {
   position: relative;
   z-index: 1;
-  padding: 16px 24px 28px;
+  display: flex;
+  min-height: 245px;
+  flex-direction: column;
+  padding: 24px;
 }
 
 .project-meta span {
@@ -546,7 +550,8 @@ h1 {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 18px;
+  margin-top: auto;
+  padding-top: 18px;
 }
 
 .project-links a,
@@ -653,8 +658,8 @@ h1 {
 }
 
 .interview-glimpse {
-  right: 32px;
-  top: 88px;
+  right: 28px;
+  top: 82px;
   display: grid;
   gap: 9px;
   width: min(230px, calc(100% - 64px));
@@ -697,8 +702,8 @@ h1 {
 }
 
 .brand-sheet {
-  top: 34px;
-  left: 34px;
+  top: 36px;
+  left: 36px;
   display: grid;
   gap: 12px;
   width: 170px;
@@ -725,7 +730,7 @@ h1 {
 
 .brand-tile {
   right: 42px;
-  top: 72px;
+  top: 84px;
   width: 144px;
   height: 144px;
   border-radius: 34px;
@@ -737,7 +742,7 @@ h1 {
 
 .brand-pill {
   right: 38px;
-  bottom: 42px;
+  bottom: 38px;
   border: 1px solid rgba(255, 255, 255, 0.76);
   border-radius: var(--radius-pill);
   padding: 13px 18px;
@@ -836,8 +841,8 @@ h1 {
 .comic-frame {
   display: grid;
   align-content: space-between;
-  width: 190px;
-  height: 210px;
+  width: 158px;
+  height: 180px;
   border: 1px solid rgba(255, 255, 255, 0.78);
   border-radius: 28px;
   padding: 18px;
@@ -861,13 +866,13 @@ h1 {
 
 .frame-one {
   left: 36px;
-  top: 46px;
+  top: 52px;
   transform: rotate(-3deg);
 }
 
 .frame-two {
-  left: 210px;
-  top: 98px;
+  left: 174px;
+  top: 106px;
   transform: rotate(4deg);
   background: rgba(255, 252, 248, 0.58);
 }
@@ -877,8 +882,8 @@ h1 {
 }
 
 .comic-bubble {
-  right: 38px;
-  top: 42px;
+  right: 34px;
+  top: 36px;
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 999px 999px 999px 22px;
   padding: 15px 19px;
@@ -890,8 +895,8 @@ h1 {
 }
 
 .comic-strip {
-  right: 42px;
-  bottom: 42px;
+  right: 34px;
+  bottom: 36px;
   display: flex;
   gap: 9px;
 }
@@ -907,8 +912,8 @@ h1 {
 }
 
 .comic-glimpse {
-  left: 44px;
-  bottom: 42px;
+  left: 36px;
+  bottom: 34px;
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
@@ -927,8 +932,8 @@ h1 {
   position: relative;
   z-index: 1;
   display: block;
-  width: min(82%, 360px);
-  max-height: 78%;
+  width: min(76%, 330px);
+  max-height: 74%;
   border: 1px solid rgba(255, 255, 255, 0.84);
   border-radius: 22px;
   object-fit: contain;
@@ -1282,13 +1287,16 @@ h1 {
     grid-template-columns: 1fr;
   }
 
+  .project-card {
+    grid-template-rows: 320px 1fr;
+  }
+
   .project-wide {
     grid-column: auto;
-    grid-template-columns: 1fr;
   }
 
   .thumb {
-    min-height: 300px;
+    min-height: 0;
   }
 
   .portrait {
@@ -1345,6 +1353,10 @@ h1 {
     padding: 66px 0;
   }
 
+  .project-card {
+    grid-template-rows: 280px 1fr;
+  }
+
   .hero-actions,
   .footer-actions {
     width: 100%;
@@ -1355,12 +1367,12 @@ h1 {
   }
 
   .thumb {
-    min-height: 260px;
+    min-height: 0;
     border-radius: 26px;
   }
 
   .project-wide .thumb {
-    min-height: 300px;
+    min-height: 0;
   }
 
   .project-wide .project-meta {
@@ -1373,6 +1385,7 @@ h1 {
   }
 
   .project-meta {
+    min-height: 0;
     padding: 12px 20px 24px;
   }
 
