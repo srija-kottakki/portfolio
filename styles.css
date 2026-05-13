@@ -1118,16 +1118,31 @@ h1 {
   padding-top: 70px;
 }
 
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.skills-grid article {
+  border: 1px solid rgba(255, 255, 255, 0.68);
+  border-radius: var(--radius-xl);
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.38);
+  box-shadow: var(--soft-shadow);
+  backdrop-filter: blur(18px);
+}
+
+.skills-grid h3 {
+  margin-bottom: 14px;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+}
+
 .skill-bar {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  border: 1px solid rgba(255, 255, 255, 0.68);
-  border-radius: var(--radius-xl);
-  padding: 18px;
-  background: rgba(255, 255, 255, 0.38);
-  box-shadow: var(--soft-shadow);
-  backdrop-filter: blur(18px);
 }
 
 .skill-bar span {
@@ -1362,6 +1377,10 @@ h1 {
   }
 
   .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid {
     grid-template-columns: 1fr;
   }
 
