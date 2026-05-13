@@ -203,10 +203,31 @@ a {
 .kicker {
   margin: 0 0 16px;
   color: rgba(119, 114, 106, 0.82);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
+}
+
+.section-kicker {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: var(--radius-pill);
+  padding: 9px 13px;
+  background: rgba(255, 255, 255, 0.42);
+  box-shadow: 0 12px 30px rgba(45, 39, 31, 0.05);
+  backdrop-filter: blur(14px);
+}
+
+.section-kicker::before {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(216, 211, 232, 0.95), rgba(234, 216, 220, 0.95));
+  content: "";
 }
 
 h1,
