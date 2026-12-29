@@ -1,355 +1,366 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Kottakki Sai Srija is a UI/UX and product design intern crafting calm, intuitive digital experiences."
-    />
-    <title>Kottakki Sai Srija</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
-    <div class="ambient ambient-three"></div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Kottakki Sai Srija — UI/UX Designer &amp; Engineer</title>
+  <meta name="description" content="Srija Kottakki is a UI/UX designer and engineer in Hyderabad. Explore her work in accessible services, brand design, learning tools and conversational AI.">
+  <meta property="og:title" content="Srija Kottakki — Design &amp; Engineering">
+  <meta property="og:description" content="From a phone call for seniors to a comic made from class notes. Six projects by Srija Kottakki.">
+  <meta property="og:image" content="https://srija-kottakki.github.io/portfolio/assets/profile.png">
+  <meta property="og:url" content="https://srija-kottakki.github.io/portfolio/">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=2">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2.3" y="4.5" width="19.4" height="15" rx="3"/><path d="m3 6 7.6 6a2.3 2.3 0 0 0 2.8 0L21 6"/>
+    </symbol>
+    <symbol id="file" viewBox="0 0 24 24">
+      <path d="M6 2.5h8l5.5 5.6v11.4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2ZM14 3v5.5h5M8.5 13h6.4m-6.4 4h5"/>
+    </symbol>
+    <symbol id="flower" viewBox="0 0 48 48">
+      <rect x="19" y="0" width="10" height="48" rx="5"/>
+      <rect x="19" y="0" width="10" height="48" rx="5" transform="rotate(45 24 24)"/>
+      <rect x="19" y="0" width="10" height="48" rx="5" transform="rotate(90 24 24)"/>
+      <rect x="19" y="0" width="10" height="48" rx="5" transform="rotate(135 24 24)"/>
+    </symbol>
+    <symbol id="spark" viewBox="0 0 60 66">
+      <path d="M32 2Q33 29 58 32Q33 36 30 64Q26 37 2 34Q27 29 32 2Z"/>
+    </symbol>
+    <symbol id="grid" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/>
+      <rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/>
+    </symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  </svg>
+  <header class="shell masthead">
+    <a class="brand" href="#top" aria-label="Srija Kottakki home">
+      <img src="assets/mark.svg" alt="" width="38" height="38">Srija Kottakki
+    </a>
+    <button type="button" class="menu" aria-expanded="false" aria-controls="nav" aria-label="Toggle navigation" hidden><span></span><span></span></button>
+    <nav id="nav" aria-label="Main">
+      <a href="#top" aria-current="location">Home</a>
+      <a href="#projects">Work</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <a class="pill dark" href="#contact">Let’s talk <svg class="icon" aria-hidden="true"><use href="#mail"/></svg></a>
+  </header>
 
-    <header class="site-header">
-      <a class="wordmark" href="#top" aria-label="Kottakki Sai Srija home">
-        <span class="profile-mark">SSK</span>
-        <span>Kottakki Sai Srija</span>
-      </a>
-      <nav class="nav" aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main id="top">
-      <section class="hero">
-        <div class="hero-orbit" aria-hidden="true">
-          <span class="shape shape-a"></span>
-          <span class="shape shape-b"></span>
-          <span class="shape shape-c"></span>
+  <main id="main">
+    <section class="shell hero" aria-labelledby="intro">
+      <div class="hero-copy">
+        <div class="location">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>
+          Hyderabad, India <span id="local-time"></span>
         </div>
-
-        <div class="hero-inner fade-up">
-          <p class="kicker">  </p>
-          <h1>
-        Hi, I am Srija. I turn messy ideas into calm, beautifully usable
-        product experiences.
-        </h1>
-          <p class="hero-subtitle">
-            Design Intern at SkySync. B.Tech Information Technology student at
-            G. Narayanamma Institute of Technology, expected graduation 2028.
-          </p>
-          <div class="hero-actions" aria-label="Portfolio actions">
-            <a class="button primary" href="#projects">View work</a>
-            <a class="button ghost" href="mailto:saisrijakottakki@gmail.com">
-              Email me
-            </a>
-          </div>
-          <div class="hero-profile" aria-label="Kottakki Sai Srija profile photo">
-            <img src="assets/profile.png" alt="Kottakki Sai Srija smiling at a laptop" />
-            <span>SSK</span>
-          </div>
+        <h1 id="intro">Hi, I’m <em>Srija.<svg class="underline" aria-hidden="true" viewBox="0 0 252 28" preserveAspectRatio="none"><path d="M4 20C79 2 158 -1 247 11M42 25C115 11 179 10 227 16"/></svg></em></h1>
+        <p class="intro"><strong>UI/UX designer</strong> and <strong>engineer</strong> turning messy ideas into calm, intuitive digital experiences.</p>
+        <div class="actions">
+          <a class="pill primary" href="#projects"><svg class="icon" aria-hidden="true"><use href="#grid"/></svg>View my work</a>
+          <a class="pill outline" href="assets/Srija-Kottakki-Resume.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Résumé</a>
         </div>
-      </section>
-
-      <section id="projects" class="section projects-section">
-        <div class="section-heading fade-up">
-          <p class="kicker section-kicker">PROJECTS</p>
-          <h2>Quietly polished product stories with crisp intent.</h2>
-        </div>
-
-        <div class="project-grid">
-          <article class="project-card fade-up">
-            <div class="thumb thumb-code">
-              <div class="thumb-window">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="interview-glimpse">
-                <strong>Live interview room</strong>
-                <span>Coding space</span>
-                <span>AI feedback</span>
-                <span>Question flow</span>
-              </div>
-              <div class="code-lines">
-                <i></i><i></i><i></i><i></i>
-              </div>
-              <div class="feedback-panel">
-                <strong>AI feedback</strong>
-                <p>Clear next step detected</p>
-              </div>
-            </div>
-            <div class="project-meta">
-              <span>Hackathon UX / Web App</span>
-              <h3>InterviewEnv</h3>
-              <p>
-                Mock Interview Web App for Meta Hackathon. Designed a clean UI
-                for realtime coding + AI feedback.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/srija-kottakki/InterviewEnv" target="_blank" rel="noreferrer">
-                  GitHub
-                </a>
-              </div>
-            </div>
-          </article>
-
-          
-
-          <article class="project-card fade-up">
-            <div class="thumb thumb-brand">
-              <div class="brand-sheet">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="brand-tile"></div>
-              <div class="brand-pill">SkySync</div>
-            </div>
-            <div class="project-meta">
-              <span>Internship / Brand Systems</span>
-              <h3>SkySync Internal Web &amp; Branding Work</h3>
-              <p>
-                Squarespace pages, internal social media visuals, and brand
-                assets built with soft consistency.
-              </p>
-            </div>
-          </article>
-
-          <article class="project-card fade-up">
-            <div class="thumb thumb-note">
-              <div class="note-stack">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-              <div class="note-panel">
-                <strong>Structured notes</strong>
-                <p>Capture, organize, revisit</p>
-              </div>
-              <div class="note-orbit"></div>
-            </div>
-            <div class="project-meta">
-              <span>Product Build / Web App</span>
-              <h3>Cominote</h3>
-              <p>
-                A clean note focused product build exploring structured content,
-                upload flows, and simple reading experiences.
-              </p>
-              <div class="project-links">
-                <a href="https://github.com/srija-kottakki/cominote" target="_blank" rel="noreferrer">
-                  GitHub
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card fade-up">
-            <div class="thumb thumb-deck">
-              <img src="assets/investella-cover.png" alt="Investella financial inclusion presentation cover" />
-              <div class="deck-label">Investella deck</div>
-            </div>
-            <div class="project-meta">
-              <span>College Project / Website UX</span>
-              <h3>Financial Inclusion Website for Women</h3>
-              <p>
-                A storytelling driven website design focused on accessibility,
-                confidence, and financial literacy.
-              </p>
-              <div class="project-links">
-                <a href="assets/INVESTELLA.pdf" target="_blank" rel="noreferrer">
-                  View case deck
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card fade-up">
-            <div class="thumb thumb-deck">
-              <img src="assets/elderease-cover.png" alt="ElderEASE senior citizens app presentation cover" />
-              <div class="deck-label">ElderEASE deck</div>
-            </div>
-            <div class="project-meta">
-              <span>Concept / Service Design</span>
-              <h3>AI App for Senior Citizens</h3>
-              <p>
-                A service assist platform exploring accessible, voice first
-                workflows for everyday support.
-              </p>
-              <div class="project-links">
-                <a href="assets/ElderEASE.pdf" target="_blank" rel="noreferrer">
-                  View case deck
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section id="about" class="section about-section">
-        <div class="portrait-wrap fade-up" aria-label="Portrait of Kottakki Sai Srija">
-          <div class="portrait">
-            <img src="assets/profile.png" alt="Kottakki Sai Srija" />
-            <span>SSK</span>
-          </div>
-        </div>
-
-        <div class="about-copy fade-up">
-          <p class="kicker">About</p>
-          <h2>Tecnically an IT student navigating through the world of design and building through code</h2>
-          <p>
-            <p>
-              My heart lies in making things better through design. I believe the smallest details, thoughtful interactions, and simple experiences can change the way people feel. I enjoy blending creativity with code to build things that feel clean, natural, and meaningful.
-           </p>
-          </p>
-
-          <div class="credentials-grid">
-            <div class="education-card">
-              <span>Education</span>
-              <strong>G. Narayanamma Institute of Technology</strong>
-              <p>Bachelor Degree in Information Technology, expected 2028.</p>
-            </div>
-            <div class="education-card">
-              <span>Highlights</span>
-              <strong>Hyderabad Startup Weekend winner + Ideathon runner up</strong>
-              <p>Built with teams across AI, accessibility, design, and web experiences.</p>
-            </div>
-            <div class="education-card badge-card">
-              <img src="assets/gssoc-ambassador.png" alt="GSSoC 2026 Ambassador badge" />
-              <div>
-                <span>Community</span>
-                <strong>GSSoC 2026 Ambassador</strong>
-                <p>Representing open source learning, collaboration, and student tech communities.</p>
-              </div>
-            </div>
-            <div class="education-card">
-              <span>Community</span>
-              <strong>Represent, connect, grow</strong>
-              <p>Latest GS Labs by GirlScript Foundation ambassador badge,Also used to represent Unstop as ambassador in my first year of Btech.</p>
-            </div>
-          </div>
-
-          <div class="values-grid" aria-label="My design values">
-            <article>
-              <span>01</span>
-              <h3>Clarity</h3>
-            </article>
-            <article>
-              <span>02</span>
-              <h3>Flow</h3>
-            </article>
-            <article>
-              <span>03</span>
-              <h3>Calm Aesthetics</h3>
-            </article>
-            <article>
-              <span>04</span>
-              <h3>Empathy in Interaction</h3>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="section skills-section">
-        <div class="section-heading fade-up">
-          <p class="kicker section-kicker">SKILLS</p>
-          <h2>A complete toolkit across design, code, tools, and collaboration.</h2>
-        </div>
-        <div class="skills-grid fade-up" aria-label="Skills">
-          <article>
-            <h3>Design</h3>
-            <div class="skill-bar">
-              <span>UI/UX Design</span>
-              <span>UI/UX Basics</span>
-              <span>Wireframing</span>
-              <span>Prototyping</span>
-              <span>User Flow Mapping</span>
-              <span>UI Systems</span>
-              <span>Typography</span>
-              <span>Visual Communication</span>
-              <span>Social Media Design</span>
-            </div>
-          </article>
-
-          <article>
-            <h3>Technical</h3>
-            <div class="skill-bar">
-              <span>C Language</span>
-              <span>HTML</span>
-              <span>CSS</span>
-              <span>Java</span>
-              <span>SQL Basics</span>
-              <span>Basics of Programming</span>
-            </div>
-          </article>
-
-          <article>
-            <h3>Tools</h3>
-            <div class="skill-bar">
-              <span>Figma</span>
-              <span>Canva</span>
-              <span>Squarespace</span>
-              <span>GitHub</span>
-              <span>Presentation Design</span>
-              <span>Web Layouts</span>
-            </div>
-          </article>
-
-          <article>
-            <h3>Soft Skills</h3>
-            <div class="skill-bar">
-              <span>Communication</span>
-              <span>Teamwork</span>
-              <span>Leadership</span>
-              <span>Time Management</span>
-              <span>Creative Thinking</span>
-              <span>Detail Oriented</span>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <footer id="contact" class="footer">
-      <div>
-        <p class="kicker">Connect</p>
-        <h2>Find me online.</h2>
       </div>
-      <div class="footer-actions">
-        <a class="button linkedin-button" href="mailto:saisrijakottakki@gmail.com">
-          Gmail
-        </a>
-        <a
-          class="button linkedin-button"
-          href="https://www.linkedin.com/in/sai-srija-kottakki-147957305"
-          target="_blank"
-          rel="noreferrer"
-        >
-          LinkedIn
-        </a>
-        <a
-          class="button linkedin-button"
-          href="https://github.com/srija-kottakki"
-          target="_blank"
-          rel="noreferrer"
-        >
-          GitHub
-        </a>
+
+      <div class="portrait">
+        <svg class="collage" role="img" aria-label="Srija smiling at her laptop, framed by a collage of paper, stars and hand-drawn doodles" viewBox="0 0 620 555">
+          <defs>
+            <path id="cutout" d="M60 320 168 320Q171 306 181 285L198 249Q213 223 224 199C237 177 239 142 251 116Q258 96 268 80C285 58 308 41 331 43Q365 44 380 72C405 90 408 125 413 161Q420 195 446 225Q488 230 504 293L515 354Q532 401 514 439L509 487 481 490 440 485 409 489 366 479 337 481 303 478 259 485 219 489 195 490 165 493 134 492 105 498 82 496Z"/>
+            <clipPath id="silhouette"><use href="#cutout"/></clipPath>
+            <pattern id="halftone" width="5" height="5" patternUnits="userSpaceOnUse"><circle r="1.1" cx="2" cy="2" fill="#362050" opacity=".23"/></pattern>
+            <pattern id="checks" width="20" height="20" patternUnits="userSpaceOnUse"><path fill="#eceffb" d="M0 0H20V20H0Z"/><path fill="#3051ed" d="M0 0H10V10H0ZM10 10H20V20H10Z"/></pattern>
+            <path id="badge-type" d="M0-54a54 54 0 1 1 0 108A54 54 0 1 1 0-54Z"/>
+          </defs>
+          <g class="scraps">
+            <path fill="#ffb8d5" d="M85 256 91 234 96 232 101 204 114 197 113 185 131 174 133 162 158 149 169 135 204 121 215 110 262 100 291 83 323 86 344 76 383 79 401 75 422 88 448 92 461 111 477 117 484 132 515 160 521 177 532 190 541 221 555 234 550 252 559 287 551 300 555 327 538 357 539 371 521 384 517 399 488 414 479 430 445 440 428 454 392 450 363 463 323 457 304 464 271 455 213 463 184 446 154 439 140 419 123 412 112 388 99 376 93 346 82 331 87 308 76 292Z"/>
+            <path fill="url(#halftone)" d="M365 100Q520 101 553 249T435 446L376 325ZM51 340 154 173 223 155 211 361Z"/>
+          </g>
+          <g class="ink" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke-width="3.4" d="M517 326C622 207 545 177 394 216S101 310 81 374"/>
+          </g>
+          <g class="photo" transform="translate(3 3)">
+            <use href="#cutout" fill="#fff" stroke="#fff" stroke-width="17" stroke-linejoin="round"/>
+            <image href="assets/profile.png" width="684" height="512" clip-path="url(#silhouette)" style="filter:grayscale(1) contrast(1.05)"/>
+          </g>
+          <g class="doodles" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M529 332C562 329 563 348 536 373S478 408 483 383C486 365 545 344 583 366" stroke="#294bf5" stroke-width="6"/>
+            <path d="M183 170 166 144M163 183 123 167M168 204 139 210" stroke="#1b1b19" stroke-width="5.5"/>
+            <path d="M423 110Q481 30 536 77Q553 99 530 102C508 103 534 54 590 81M429 85 421 113 450 103" stroke="#171716" stroke-width="3.2"/>
+            <g transform="translate(24 252) rotate(-12)">
+              <use href="#spark" width="90" height="100" fill="#ffda4b" stroke="#141411" stroke-width="2.6"/>
+              <use href="#spark" x="68" y="-10" width="33" height="39" fill="#171716"/>
+            </g>
+            <use href="#spark" x="521" y="141" width="59" height="65" fill="#294bf5"/>
+            <use href="#spark" x="563" y="127" width="25" height="29" fill="#171716"/>
+            <g transform="translate(48 462) rotate(-14)">
+              <path fill="url(#checks)" opacity=".94" d="m0 0 153 1-6 5 4 6-3 5 4 7-6 6 5 9-153 1 4-6-4-5 3-6-4-5 5-6-5-6Z"/>
+            </g>
+          </g>
+          <g transform="translate(487 447) rotate(13)">
+            <g class="stamp">
+              <circle r="78" fill="#ffda52" stroke="white" stroke-width="6"/>
+              <circle r="74.5" fill="none" stroke="#191916" stroke-width="2.5"/>
+              <text class="stamp-type"><textPath href="#badge-type" textLength="332" startOffset="5">DESIGNER ✳ ENGINEER ✳</textPath></text>
+              <g fill="#171716"><ellipse cx="-13" cy="-12" rx="4.7" ry="12"/><ellipse cx="13" cy="-12" rx="4.7" ry="12"/></g>
+              <path d="M-31 7C-19 40 21 40 31 7M-35 11-28 4M27 4 35 11" fill="none" stroke="#171716" stroke-linecap="round" stroke-width="4.5"/>
+            </g>
+          </g>
+          <text x="455" y="40" class="note" transform="rotate(-5 455 40)">that’s me!</text>
+        </svg>
       </div>
-    </footer>
-  </body>
+    </section>
+    <div class="ribbon" role="group" aria-label="Design and engineering disciplines">
+      <div class="strip">
+        <span>UI/UX Design</span><svg aria-hidden="true"><use href="#flower"/></svg>
+        <span>Graphic Design</span><svg aria-hidden="true"><use href="#flower"/></svg>
+        <span>Creative Coding</span><svg aria-hidden="true"><use href="#flower"/></svg>
+        <span>Product Design</span><svg aria-hidden="true"><use href="#flower"/></svg>
+        <span>AI Agents</span><svg aria-hidden="true"><use href="#flower"/></svg>
+        <span>Prototyping</span><svg aria-hidden="true"><use href="#flower"/></svg>
+      </div>
+      <button class="motion" type="button" aria-label="Pause scrolling" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zm8 0h4v16h-4z"/><path d="m6 3 14 9-14 9Z"/></svg>
+      </button>
+    </div>
+    <section id="projects" class="shell work section" aria-labelledby="work-title">
+      <div class="section-head">
+        <h2 id="work-title">Selected <em>work</em><svg class="rays" viewBox="0 0 50 44" aria-hidden="true"><path d="m5 22 6-18m6 24L36 9M23 39l22-5"/></svg></h2>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button type="button" data-filter="design" aria-pressed="false">Design</button>
+          <button type="button" data-filter="code" aria-pressed="false">Code</button>
+        </div>
+      </div>
+      <p class="sr-only" role="status" id="count"></p>
+      <div class="projects">
+        <article data-category="design" id="elderease">
+          <div class="cover elder" aria-hidden="true">
+            <div class="phone"><img loading="lazy" src="assets/work/elderease-home.png" alt=""></div>
+            <div class="phone"><img loading="lazy" src="assets/work/elderease-wallet.png" alt=""></div>
+            <div class="phone"><img loading="lazy" src="assets/work/elderease-login.png" alt=""></div>
+          </div>
+          <div class="caption">
+            <div><div class="category">Service design · Accessibility</div><h3>ElderEASE</h3></div>
+            <span class="prize">Startup Weekend winner</span>
+          </div>
+          <p>A helpline for older adults to book rides and order groceries, with a companion app for caregivers.</p>
+          <details>
+            <summary>Explore ElderEASE</summary>
+            <div class="story">
+              <p class="lead">How do you book a cab when the biggest hurdle is using the booking app?</p>
+              <h4>Start with a phone call</h4>
+              <p>I led our team through 54 hours of research, prototyping and pitching at Techstars Startup Weekend Hyderabad. We heard from 45 people through conversations and an online survey. Our starting point was a familiar problem for older adults who rely on family to order groceries or arrange a ride.</p>
+              <p>We designed a toll-free helpline. A caller tells an AI agent what they need, gets a confirmation and can pay for a delivery in cash or from their wallet.</p>
+              <h4>Give caregivers a different view</h4>
+              <p>We kept subscriptions, service history and payments in a companion app. That lets family members check on a booking without making the caller navigate a menu on a screen.</p>
+              <p><strong>Our team won first place at Startup Weekend Hyderabad 2025.</strong></p>
+              <a class="pill primary" href="assets/ElderEASE.pdf" target="_blank" rel="noopener">View case deck (PDF)</a>
+            </div>
+          </details>
+        </article>
+
+        <article data-category="code design" id="cominote">
+          <div class="cover comic" aria-hidden="true"><img src="assets/work/cominote.svg" alt="" loading="lazy"></div>
+          <div class="caption">
+            <div><div class="category">Product design · Web app</div><h3>Cominote</h3></div>
+          </div>
+          <p>A study tool that turns dense notes and screenshots into comic strips.</p>
+          <details>
+            <summary>Explore Cominote</summary>
+            <div class="story">
+              <p class="lead">What if you could read your class notes one comic panel at a time?</p>
+              <h4>From a page to a sequence</h4>
+              <p>I built a learning tool that accepts pasted text, documents and images. Optical character recognition pulls words out of screenshots, and the app breaks the material into connected ideas for a comic strip.</p>
+              <h4>Keep the reading flow simple</h4>
+              <p>I split the interface into three parts so students can see what they uploaded, track processing and read the result. They can choose an illustration style, revisit recent comics or save a strip as an image.</p>
+              <p class="tools">Python · Flask · JavaScript · Firebase · OCR</p>
+              <a class="pill primary" href="https://github.com/srija-kottakki/cominote" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+          </details>
+        </article>
+
+        <article data-category="design" id="investella">
+          <div class="cover invest" aria-hidden="true">
+            <div class="phone"><img loading="lazy" src="assets/work/investella-login.png" alt=""></div>
+            <div class="phone"><img loading="lazy" src="assets/work/investella-home.png" alt=""></div>
+          </div>
+          <div class="caption">
+            <div><div class="category">Fintech · Web &amp; mobile UX</div><h3>Investella</h3></div>
+            <span class="prize">Ideathon runner-up</span>
+          </div>
+          <p>Funding and mentorship in one place for women starting a business.</p>
+          <details>
+            <summary>Explore Investella</summary>
+            <div class="story">
+              <p class="lead">A founder may need advice from a peer before she’s ready to apply for a loan.</p>
+              <h4>Two starting points</h4>
+              <p>I designed the Figma prototype and user flows for a financial inclusion platform for women entrepreneurs. I gave two actions equal space on the home screen. A founder can explore a loan or join a community to ask questions and learn from other women.</p>
+              <h4>Make the funding process easier to follow</h4>
+              <p>We mapped how someone without traditional collateral might use transaction history to support an application. I used a short visual story in our pitch to connect that idea to the screens and explain the proposed credit assessment.</p>
+              <p><strong>Our team placed first runner-up at the Women’s Leadership Conclave Ideathon at GNITS.</strong></p>
+              <a class="pill primary" href="assets/INVESTELLA.pdf" target="_blank" rel="noopener">View case deck (PDF)</a>
+            </div>
+          </details>
+        </article>
+
+        <article data-category="code design" id="interviewenv">
+          <div class="cover interview" aria-hidden="true">
+            <div class="interview-window">
+              <div class="mock-nav"><b>InterviewEnv</b><span>Practice room</span></div>
+              <div class="mock-body">
+                <div class="wave"></div>
+                <strong>Tell me about a project<br>you’re proud of.</strong>
+                <div class="mock-field">Your answer <span>●</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="caption">
+            <div><div class="category">AI · Hackathon UX</div><h3>InterviewEnv</h3></div>
+          </div>
+          <p>An interview simulator that asks follow-up questions and gives feedback after each answer.</p>
+          <details>
+            <summary>Explore InterviewEnv</summary>
+            <div class="story">
+              <p class="lead">An interview is a conversation. Your last answer should shape the next question.</p>
+              <h4>From a coding space to a mock interview</h4>
+              <p>My initial interface explored live coding alongside AI feedback. For the Meta PyTorch Hackathon, I built a web app and an OpenEnv environment with three levels of practice, from basic introductions to behavioural questions under pressure.</p>
+              <h4>Make feedback specific</h4>
+              <p>I wrote grading rules for relevance, clarity, confidence and consistency. Each answer earns a score from zero to one and can change the follow-up. The same environment supports repeated training and evaluation of AI agents.</p>
+              <p class="tools">Python · FastAPI · OpenEnv · JavaScript · Docker · Hugging Face Spaces</p>
+              <a class="pill primary" href="https://github.com/srija-kottakki/InterviewEnv" target="_blank" rel="noopener">View on GitHub</a>
+            </div>
+          </details>
+        </article>
+
+        <article data-category="design code" id="skysync">
+          <div class="cover sky" aria-hidden="true">
+            <div class="sky-art"><i></i><i></i><i></i><i></i><i></i></div><span>SkySync</span>
+          </div>
+          <div class="caption">
+            <div><div class="category">Web design · Branding · AI</div><h3>SkySync</h3></div>
+          </div>
+          <p>From building a consistent web presence to improving how a client’s AI agent responds.</p>
+          <details>
+            <summary>Explore SkySync</summary>
+            <div class="story">
+              <p class="lead">At SkySync, I worked on how a company looks on the web and how its agent sounds in conversation.</p>
+              <h4>Design Intern</h4>
+              <p>I built Squarespace pages and created internal brand assets and social media graphics. I carried the same typography, spacing and visual hierarchy across web layouts and smaller formats.</p>
+              <h4>Forward Deployed Engineer</h4>
+              <p>After my promotion, I worked on a client-facing Salesforce Agentforce agent. I traced issues such as repeated greetings and incorrect answers, adjusted the conversational workflows and tested fixes before release.</p>
+              <p class="tools">Squarespace · Graphic design · Salesforce Agentforce · Claude · OpenAI models</p>
+              <p class="credit">The cover is a portfolio illustration. Client work stays private.</p>
+            </div>
+          </details>
+        </article>
+
+        <article data-category="code" id="kabaadi">
+          <div class="cover kabaadi" aria-hidden="true"><img loading="lazy" src="assets/work/kabaadi.svg" alt=""></div>
+          <div class="caption">
+            <div><div class="category">Sustainability · Prototype</div><h3>Kabaadi</h3></div>
+          </div>
+          <p>A digital waste exchange that connects recycling with clean energy.</p>
+          <details>
+            <summary>Explore Kabaadi</summary>
+            <div class="story">
+              <p class="lead">What happens after somebody decides to throw something away?</p>
+              <h4>Two paths for waste</h4>
+              <p>Our team explored a digital exchange for waste in India. We looked at how materials could move back into use or contribute to clean energy, and how to account for the people who collect them.</p>
+              <h4>From campus to submission</h4>
+              <p>We worked on a Python and FastAPI prototype. GNITS selected our idea for submission to Smart India Hackathon 2025.</p>
+              <p class="credit">The cover is an illustration of the exchange concept.</p>
+            </div>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about section" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-copy">
+          <h2 id="about-title">A little <em>about me</em></h2>
+          <p>I’m Kottakki Sai Srija, an IT student in Hyderabad. I feel at home sketching a first idea in Figma, writing code and figuring out why an AI agent keeps saying hello.</p>
+          <p>I care about clarity, a natural flow and a calm visual rhythm. For me, empathy shows up in small decisions, like letting someone order groceries with a phone call.</p>
+          <div class="signed" aria-hidden="true">Srija <svg viewBox="0 0 42 35"><path d="M20 32Q-6 14 5 5Q14-2 21 15Q27-1 36 6Q46 14 20 32Z"/></svg></div>
+        </div>
+        <div class="bio">
+          <div>
+            <span class="category">Experience · 2026</span>
+            <h3>SkySync</h3>
+            <p>Promoted from Design Intern to Forward Deployed Engineer. I worked on Squarespace, brand design and production AI agents.</p>
+          </div>
+          <div>
+            <span class="category">Education · Class of 2028</span>
+            <h3>G. Narayanamma Institute of Technology and Science</h3>
+            <p>B.Tech in Information Technology, Hyderabad. Member of the Innovation and Incubation Cell’s design team in 2025–26.</p>
+          </div>
+          <div>
+            <span class="category">Leadership &amp; community</span>
+            <h3>Abhaya, GNITS</h3>
+            <p>As Vice President of the Women’s Protection Cell, I lead the board and organise workshops on safety, cyber awareness and mental well-being.</p>
+            <div class="badge">
+              <a href="assets/gssoc-ambassador.png" target="_blank" rel="noopener"><img src="assets/gssoc-ambassador.png" width="90" height="90" loading="lazy" alt="View my GSSoC 2026 Ambassador badge"></a>
+              <p><strong>GSSoC 2026 Ambassador</strong><br>GS Labs by GirlScript Foundation. I also represented Unstop in my first year of B.Tech.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="skills" class="section shell skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">My <em>toolkit</em><svg class="rays" viewBox="0 0 50 44" aria-hidden="true"><path d="m5 22 6-18m6 24L36 9M23 39l22-5"/></svg></h2>
+      <div class="skill-row">
+        <h3>Design</h3><p>UI/UX fundamentals, wireframing, prototyping, user flow mapping, UI systems, typography, visual communication, social media design, presentations and web layouts.</p>
+      </div>
+      <div class="skill-row">
+        <h3>Programming</h3><p>Programming fundamentals, Python, C, C++, Java, HTML, CSS, JavaScript and SQL basics.</p>
+      </div>
+      <div class="skill-row">
+        <h3>Tools &amp; AI</h3><p>Figma, Canva, Squarespace, Git, GitHub, VS Code, FastAPI, Docker, Hugging Face Spaces, OpenEnv, Salesforce Agentforce, Claude, OpenAI models, AI agent testing and debugging.</p>
+      </div>
+      <div class="skill-row">
+        <h3>Collaboration</h3><p>Communication, teamwork, leadership, time management, creative thinking and attention to detail.</p>
+      </div>
+    </section>
+  </main>
+  <footer id="contact">
+    <div class="shell">
+      <div class="signoff">
+        <h2>Let’s <em>talk.</em></h2>
+        <div>
+          <p>Have a project, a role or a question in mind?</p>
+          <div class="contact-links">
+            <a href="mailto:saisrijakottakki@gmail.com">saisrijakottakki@gmail.com</a>
+            <button class="copy" type="button" aria-label="Copy email address" hidden>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h.5"/></svg>
+            </button>
+            <span class="copy-status" role="status"></span>
+          </div>
+        </div>
+      </div>
+      <div class="footline">
+        <a class="brand" href="#top"><svg aria-hidden="true"><use href="#flower"/></svg>Srija Kottakki</a>
+        <div class="elsewhere">
+          <a href="https://www.linkedin.com/in/sai-srija-kottakki-147957305/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/srija-kottakki" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:saisrijakottakki@gmail.com">Email</a>
+        </div>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="case" aria-labelledby="case-title">
+    <div class="dialog-head">
+      <h2 id="case-title"></h2>
+      <form method="dialog"><button aria-label="Close project" class="close" autofocus><svg class="icon" aria-hidden="true"><use href="#cross"/></svg></button></form>
+    </div>
+    <div class="dialog-body"></div>
+  </dialog>
+</body>
 </html>

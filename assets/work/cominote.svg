@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="#16151b">
+  <defs>
+    <pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle r="2.6" cx="5.5" cy="5.5" fill="#b96714" opacity=".48"/></pattern>
+    <pattern id="lines" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><rect width="4" height="12" fill="#020116" opacity=".23"/></pattern>
+    <path id="burst" d="M86 318 167 288 67 192 255 225 211 106 345 189 402 86 451 173 536 109 532 189 732 92 670 203 846 187 776 288 840 326 719 359 768 445 583 394 566 489 489 419 440 481 382 423 251 490 272 396 111 426 168 360Z"/>
+    <path id="type" fill-rule="evenodd" d="M76 42H49L51 30H35L28 89H44L47 70H73L67 103 55 115H10L0 104 13 14 25 3H70L81 14ZM89 115 80 104 89 41 100 31H139L148 42 139 105 128 115ZM108 93H117L123 52H114ZM145 115 157 31H180L179 39 189 31H207L213 40 224 31H247L254 41 244 115H220L228 53H216L207 115H184L192 53H180L171 115ZM254 115 266 31H291L279 115ZM266 23 269 3H295L292 23ZM288 115 304 3H328L340 55 347 3H373L357 115H333L321 63 314 115ZM376 115 367 104 376 41 387 31H426L435 42 426 105 415 115ZM395 93H404L410 52H401ZM450 31 453 9H478L475 31H490L487 52H472L466 94H482L479 115H447L439 106 447 52H438L441 31ZM496 115 487 104 496 41 507 31H547L555 42 550 81H514L512 94H525L526 88H549L547 105 536 115ZM517 64H530L532 51H519Z"/>
+  </defs>
+  <rect width="900" height="600" fill="#ffd553"/>
+  <path fill="#ffb332" d="M460 295 0 11V0H146ZM460 295 346 0H475ZM460 295 697 0H873ZM460 295 900 116V247ZM460 295 900 358V470ZM460 295 835 600H653ZM460 295 509 600H388ZM460 295 109 600H0V564ZM460 295 0 430V321ZM460 295 0 191V112Z"/>
+  <path fill="url(#dots)" d="M0 0H900V128Q527-59 0 185ZM0 398Q401 617 900 402V600H0Z"/>
+  <g transform="rotate(-8 450 300)" stroke="#15161c" stroke-width="8" stroke-linejoin="round">
+    <use href="#burst" transform="translate(5 22)"/>
+    <use href="#burst" fill="#fff9ed"/>
+    <use href="#burst" fill="url(#lines)" stroke="none" transform="translate(450 300) scale(.9 .78) translate(-450 -300)"/>
+    <g transform="translate(150 216) scale(1.12 1.35)" stroke-width="10" paint-order="stroke">
+      <use href="#type" fill="#16151b" transform="translate(4 10)"/>
+      <use href="#type" fill="#ff646e"/>
+    </g>
+  </g>
+  <g stroke="#18171c" stroke-width="7" stroke-linejoin="round">
+    <path fill="#5373fd" d="m128 154-18-31-41-3 34-22-7-39 30 26 33-16-11 35 24 28-35-3Z"/>
+    <path fill="#5373fd" d="m788 438 27 29 42-8-25 38 14 33-40-13-26 26 1-37-37-17 39-12Z"/>
+    <path fill="#ff7378" d="m290 490 51 11-28 24 52 28-98-15 28-26Z"/>
+  </g>
+</svg>

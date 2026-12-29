@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <defs>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path d="M0 44V0H44" fill="none" stroke="#617824" stroke-width="2" opacity=".21"/></pattern>
+    <path id="leaf" d="M0 0C-45-175-42-282 75-305C75-147 129-81 0 0Z"/>
+    <path id="label" d="M-385-99H385V99H-385Z"/>
+  </defs>
+  <path fill="#daf57b" d="M0 0H900V600H0Z"/>
+  <path fill="url(#grid)" d="M0 0H900V600H0Z"/>
+  <g transform="translate(450 300)" fill="#1b6749">
+    <use href="#leaf"/><use href="#leaf" transform="rotate(30)"/><use href="#leaf" transform="rotate(60)"/>
+    <use href="#leaf" transform="rotate(90)"/><use href="#leaf" transform="rotate(120)"/><use href="#leaf" transform="rotate(150)"/>
+    <use href="#leaf" transform="rotate(180)"/><use href="#leaf" transform="rotate(210)"/><use href="#leaf" transform="rotate(240)"/>
+    <use href="#leaf" transform="rotate(270)"/><use href="#leaf" transform="rotate(300)"/><use href="#leaf" transform="rotate(330)"/>
+    <g transform="rotate(-7)" fill="#153b2a" stroke="#153b2a" stroke-width="5">
+      <use href="#label" transform="translate(6 12)"/>
+      <use href="#label" fill="#fff8dc"/>
+      <g transform="translate(-326 0)" fill="none" stroke-width="8">
+        <path d="M0-54Q27-52 31-32M31-32 34-50M31-32 13-39M38-21 56 13Q66 37 42 44H18M16 44 30 29M16 44 30 57M1 44H-34Q-69 44-53 12L-42-8M-42-8-59-3M-42-8-37 11M-32-22-24-37Q-15-54 0-54" transform="translate(25) scale(.9)" stroke-linecap="round"/>
+      </g>
+      <text x="62" y="51" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-weight="bold" font-size="150" letter-spacing="-10" stroke="none">Kabaadi</text>
+    </g>
+  </g>
+</svg>
