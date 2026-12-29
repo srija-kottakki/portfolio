@@ -84,7 +84,9 @@ filters.addEventListener('click', event => {
   for (const article of articles) {
     article.hidden = category !== 'all' && !article.dataset.category.split(' ').includes(category);
   }
-  document.querySelector('#count').textContent = articles.filter(item => !item.hidden).length + ' projects shown';
+  const visible = articles.filter(item => !item.hidden);
+  document.querySelector('#mandateguard').classList.toggle('feature', visible.length % 2 === 1);
+  document.querySelector('#count').textContent = visible.length + ' projects shown';
 });
 
 // Leave the native disclosures available when scripting or dialog support is absent.

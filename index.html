@@ -7,14 +7,14 @@
   <title>Kottakki Sai Srija — UI/UX Designer &amp; Engineer</title>
   <meta name="description" content="Srija Kottakki is a UI/UX designer and engineer in Hyderabad. Explore her work in accessible services, brand design, learning tools and conversational AI.">
   <meta property="og:title" content="Srija Kottakki — Design &amp; Engineering">
-  <meta property="og:description" content="From a phone call for seniors to a comic made from class notes. Six projects by Srija Kottakki.">
+  <meta property="og:description" content="From a phone call for seniors to a comic made from class notes. Seven projects by Srija Kottakki.">
   <meta property="og:image" content="https://srija-kottakki.github.io/portfolio/assets/profile.png">
   <meta property="og:url" content="https://srija-kottakki.github.io/portfolio/">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script src="portfolio.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="portfolio.js?v=3" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -140,6 +140,44 @@
       </div>
       <p class="sr-only" role="status" id="count"></p>
       <div class="projects">
+        <article data-category="design code" id="mandateguard" class="feature">
+          <div class="cover mandate" aria-hidden="true">
+            <img src="assets/work/mandateguard.png" width="1200" height="675" alt="" loading="lazy">
+          </div>
+          <div class="feature-copy">
+            <div class="caption">
+              <div>
+                <div class="category">PayPal Hackathon · Fintech &amp; AI</div>
+                <h3>MandateGuard</h3>
+              </div>
+              <span class="prize">Latest project</span>
+            </div>
+            <p>A $1 trial can turn into a $69.99 monthly charge. We built a way to spot the difference before you subscribe.</p>
+            <span class="feature-action" aria-hidden="true">Read project story</span>
+          </div>
+          <details>
+            <summary>Explore MandateGuard</summary>
+            <div class="story">
+              <p class="lead">What happens when “cancel anytime” comes with 24 monthly payments?</p>
+              <p>For the PayPal Hackathon, our team built a checkpoint between choosing a subscription and approving it. Shoppers tell MandateGuard what they expect to pay. It compares that expectation with the billing terms and flags any surprises.</p>
+              <h4>What I built</h4>
+              <p>I used Gemini to extract expectations and merchant claims from plain language. I built and tested the TypeScript rules that check the actual price, billing interval, trial and commitment. The interface points back to the relevant term so shoppers can see why a warning appeared.</p>
+              <figure class="product-shot">
+                <a href="assets/work/subscription-review.png" target="_blank" rel="noopener"><img src="assets/work/subscription-review.png" alt="Open the full-size MandateGuard demo showing the offer, the shopper’s expectation and three billing warnings" loading="lazy"></a>
+                <figcaption>Our sample plan compared with a shopper’s $10 monthly limit.</figcaption>
+              </figure>
+              <h4>Testing the same idea with UPI</h4>
+              <p>I also built a UPI simulator that compares the maximum authorised debit with the shopper’s limit. The demo uses sample data. It never initiates a payment.</p>
+              <p class="tools">TypeScript · Next.js · Gemini · PayPal Sandbox</p>
+              <div class="case-links">
+                <a class="pill primary" href="https://mandateguard-tbjq.onrender.com/demo" target="_blank" rel="noopener">Try live demo</a>
+                <a class="pill outline" href="https://github.com/shreyav2107/MandateGuard-paypal-hackathon" target="_blank" rel="noopener">View on GitHub</a>
+                <a class="pill outline" href="https://github.com/shreyav2107/MandateGuard-paypal-hackathon/blob/main/assets/MandateGuard-demo.mp4" target="_blank" rel="noopener">Demo video</a>
+              </div>
+            </div>
+          </details>
+        </article>
+
         <article data-category="design" id="elderease">
           <div class="cover elder" aria-hidden="true">
             <div class="phone"><img loading="lazy" src="assets/work/elderease-home.png" alt=""></div>
@@ -195,7 +233,7 @@
             <div><div class="category">Fintech · Web &amp; mobile UX</div><h3>Investella</h3></div>
             <span class="prize">Ideathon runner-up</span>
           </div>
-          <p>Funding and mentorship in one place for women starting a business.</p>
+          <p>A funding and mentorship platform for women founders, designed for the Women’s Leadership Conclave Ideathon at GNITS.</p>
           <details>
             <summary>Explore Investella</summary>
             <div class="story">
@@ -222,7 +260,8 @@
             </div>
           </div>
           <div class="caption">
-            <div><div class="category">AI · Hackathon UX</div><h3>InterviewEnv</h3></div>
+            <div><div class="category">OpenEnv · Meta PyTorch Hackathon</div><h3>InterviewEnv</h3></div>
+            <span class="prize">Round one cleared</span>
           </div>
           <p>An interview simulator that asks follow-up questions and gives feedback after each answer.</p>
           <details>
@@ -230,9 +269,10 @@
             <div class="story">
               <p class="lead">An interview is a conversation. Your last answer should shape the next question.</p>
               <h4>From a coding space to a mock interview</h4>
-              <p>My initial interface explored live coding alongside AI feedback. For the Meta PyTorch Hackathon, I built a web app and an OpenEnv environment with three levels of practice, from basic introductions to behavioural questions under pressure.</p>
+              <p>I explored live coding alongside AI feedback in the interface. For the Meta PyTorch Hackathon, we built a web app with OpenEnv that offers three levels of practice, from basic introductions to behavioural questions under pressure.</p>
               <h4>Make feedback specific</h4>
-              <p>I wrote grading rules for relevance, clarity, confidence and consistency. Each answer earns a score from zero to one and can change the follow-up. The same environment supports repeated training and evaluation of AI agents.</p>
+              <p>We wrote grading rules for relevance, clarity, confidence and consistency. Each answer earns a score from zero to one and can change the follow-up. The same environment supports repeated training and evaluation of AI agents.</p>
+              <p><strong>Our team cleared the first round of the Meta PyTorch Hackathon.</strong></p>
               <p class="tools">Python · FastAPI · OpenEnv · JavaScript · Docker · Hugging Face Spaces</p>
               <a class="pill primary" href="https://github.com/srija-kottakki/InterviewEnv" target="_blank" rel="noopener">View on GitHub</a>
             </div>
@@ -319,10 +359,10 @@
         <h3>Design</h3><p>UI/UX fundamentals, wireframing, prototyping, user flow mapping, UI systems, typography, visual communication, social media design, presentations and web layouts.</p>
       </div>
       <div class="skill-row">
-        <h3>Programming</h3><p>Programming fundamentals, Python, C, C++, Java, HTML, CSS, JavaScript and SQL basics.</p>
+        <h3>Programming</h3><p>Programming fundamentals, Python, C, C++, Java, HTML, CSS, JavaScript, TypeScript and SQL basics.</p>
       </div>
       <div class="skill-row">
-        <h3>Tools &amp; AI</h3><p>Figma, Canva, Squarespace, Git, GitHub, VS Code, FastAPI, Docker, Hugging Face Spaces, OpenEnv, Salesforce Agentforce, Claude, OpenAI models, AI agent testing and debugging.</p>
+        <h3>Tools &amp; AI</h3><p>Figma, Canva, Squarespace, Git, GitHub, VS Code, Next.js, FastAPI, Docker, Hugging Face Spaces, OpenEnv, Salesforce Agentforce, Gemini, Claude, OpenAI models, AI agent testing and debugging.</p>
       </div>
       <div class="skill-row">
         <h3>Collaboration</h3><p>Communication, teamwork, leadership, time management, creative thinking and attention to detail.</p>

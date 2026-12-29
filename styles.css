@@ -198,7 +198,7 @@ article { min-width: 0; position: relative }
 h3 { font-size: clamp(1.85rem,2.55vw,2.6rem) }
 .category { display: block; color: #555650; font-size: .88rem; letter-spacing: .005em; font-weight: 555; margin-bottom: .36rem }
 .prize { font: 600 clamp(1.1rem,1.55vw,1.55rem)/1.1 Caveat,cursive; color: #173fcb; transform: rotate(-3deg); text-align: right }
-article > p, .bio p, .story p, .skill-row p { color: var(--body); font-size: clamp(1.04rem,1.25vw,1.19rem); max-width: 56ch }
+article > p, .feature-copy > p, .bio p, .story p, .skill-row p { color: var(--body); font-size: clamp(1.04rem,1.25vw,1.19rem); max-width: 56ch }
 summary { cursor: pointer; font-weight: 650; color: var(--blue) }
 details { margin-top: .9rem }
 .case-trigger { text-align: left; letter-spacing: inherit; font-weight: inherit; line-height: inherit }
@@ -207,6 +207,44 @@ details { margin-top: .9rem }
 .case-trigger:focus-visible::before { outline: 3px solid var(--blue); outline-offset: 7px }
 .case-trigger::after { content: "+"; font-size: .73em; vertical-align: .1em; margin-left: .5em; display: inline-block; color: var(--blue); transition: transform .28s var(--ease) }
 
+/* The latest project leads an odd-sized selection. */
+.mandate { background: #199175; isolation: isolate }
+.mandate::before, .mandate::after {
+  content: "";
+  z-index: -1;
+  position: absolute;
+  width: 99%;
+  height: 95%;
+  background: #60cba3;
+  border-radius: 50%;
+  left: -32%;
+  top: 23%;
+  transform: rotate(25deg);
+}
+.mandate::after { left: 56%; top: -55%; background: #0b745e }
+.mandate > img { width: 86%; height: auto; transform: rotate(-4deg); box-shadow: 0 2.8cqw 4cqw #04332859; border-radius: 1.8cqw }
+.dialog-body .mandate { max-width: 100%; aspect-ratio: 16 / 9 }
+.dialog-body .mandate img { width: 100%; transform: none; box-shadow: none; border-radius: 0 }
+.product-shot { margin: 2rem 0; text-align: center }
+.product-shot img { width: 100%; border: 1px solid var(--rule); border-radius: .8rem }
+.product-shot a { display: block; cursor: zoom-in }
+.product-shot figcaption { font-size: .94rem; color: #555650; margin-top: .65rem }
+.case-links { display: flex; flex-wrap: wrap; gap: .35rem .8rem }
+.feature-action { display: none }
+@media (min-width: 711px) {
+  .feature { grid-column: 1 / -1; display: grid; grid-template-columns: 55% 1fr; align-items: center; gap: 0 5% }
+  .feature .cover { aspect-ratio: 1.65 }
+  .feature .caption { margin-top: 0; margin-bottom: 1.2rem; flex-direction: column-reverse; align-items: start; gap: 1.2rem; display: flex }
+  .feature h3 { font-size: clamp(2rem,3.55vw,3.6rem) }
+  .feature .prize { font-size: clamp(1.4rem,2.1vw,2rem); margin: 0; transform: rotate(-4deg) }
+  .feature .feature-copy > p { font-size: clamp(1.05rem,1.48vw,1.42rem); max-width: 37ch }
+  .feature:has(.case-trigger) .feature-action { display: inline-block; color: var(--blue); font-weight: 640; margin-top: 1.35rem; border-bottom: 1px solid }
+  .feature details { grid-column: 1 / -1 }
+}
+@media (min-width: 711px) and (max-width: 870px) {
+  .feature .caption { gap: .5rem; margin-bottom: .6rem }
+  .feature:has(.case-trigger) .feature-action { margin-top: .65rem }
+}
 /* Device frames use the original Figma screens extracted from the two decks. */
 .elder { background: #c3ebe2 }
 .elder::before, .invest::before { content: ""; position: absolute; width: 130%; height: 82%; background: #91d6c9; border-radius: 50%; top: 58%; transform: rotate(12deg) }
