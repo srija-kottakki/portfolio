@@ -274,14 +274,22 @@ details { margin-top: .9rem }
 .mock-body strong { display: block; font-size: 4.4cqw; letter-spacing: -.06em; line-height: 1.04 }
 .mock-field { margin: 4.6cqw auto 0; width: 90%; padding: 1.55cqw 2.5cqw; background: #f3f0ff; border-radius: 2cqw; color: #68637c; font-size: 1.9cqw }
 .mock-field span { color: #7051f5; font-size: 2.65cqw }
-.sky { background: #122c86; color: #fff }
-.sky-art { position: absolute; width: 105%; height: 130%; top: 1%; left: -2%; rotate: -25deg }
-.sky-art i { width: 105%; height: 55%; border-radius: 100%; position: absolute; top: 0; background: linear-gradient(6deg,#122c86 35%,#506fff 78%,#98c4ff) }
-.sky-art i:nth-child(2) { top: 14% }
-.sky-art i:nth-child(3) { top: 28% }
-.sky-art i:nth-child(4) { top: 42% }
-.sky-art i:nth-child(5) { top: 56% }
-.sky span { position: relative; font-weight: 700; font-size: 14cqw; letter-spacing: -.045em }
+.sky { background: radial-gradient(130% 130% at 82% 0, #193965, #0d1f3d 44%, #05070f 100%) }
+.sky::before, .sky::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-radial-gradient(ellipse 86% 102% at 4% -38%, transparent 0 2.2cqw, #71befa70 2.28cqw 2.41cqw, transparent 2.5cqw);
+  mask-image: linear-gradient(155deg, black 7%, transparent 60%);
+}
+.sky::after { transform: rotate(180deg) }
+.sky-logo { width: 67%; position: absolute; transform: translate(-2%, -1.4%); z-index: 1 }
+.sky-logo img { position: relative; width: 100%; height: auto }
+/* The supplied mark has transparent lettering. White paper shows through it. */
+.sky-logo::before { content: ""; position: absolute; inset: 41% 15% 38% 18%; background: white }
+.client-sites { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem }
+.client-sites a { font-weight: 650; color: var(--blue); text-decoration: underline; text-underline-offset: .25em }
+.client-sites a:hover { text-decoration-thickness: 2px }
 
 /* Profile and contact */
 .about { background: #efeee8 }
